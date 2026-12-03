@@ -3,3 +3,46 @@
 /* Version 2: photography-led editorial design. */
 .hero{grid-template-columns:1fr 1.13fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:64px}.hero h1{font-size:clamp(43px,5.5vw,77px)}.hero-figure{margin:0;align-self:center;min-width:0}.hero-image{display:block;width:100%;height:auto;min-height:0;aspect-ratio:1.48;object-fit:cover;object-position:center}.hero-figure figcaption{font-size:10px;text-transform:uppercase;letter-spacing:1.35px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}.semester-grid,.topic-grid,.project-grid{gap:24px}.semester-card,.semester-card:first-child{padding:0;min-height:0;background:transparent;border-bottom:1px solid var(--line)}.semester-card:hover{background:transparent;transform:translateY(-2px)}.semester-image,.topic-image{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.semester-copy{padding:18px 0 25px}.semester-card h3{margin:13px 0 10px}.semester-card .small,.topic-card .small{color:var(--muted);font-size:10px;letter-spacing:1.25px}.semester-card:first-child .small{color:var(--dark)}.announcement{background:var(--soft);border:0;padding:26px 30px;margin-top:32px}.topic-card{padding:0;min-height:0;border-top:0;border-bottom:1px solid var(--line)}.topic-copy{padding:19px 0 26px}.topic-card h3{margin:12px 0 9px}.text-link{font-size:14px;font-weight:bold;text-decoration:underline;text-underline-offset:4px}.editorial-split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}.editorial-image{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.objectives-split{grid-template-columns:0.8fr 1.2fr}.numbered li{font-size:18px;grid-template-columns:34px 1fr;gap:12px;padding:18px 0}.semester-banner{display:block;width:100%;max-height:370px;aspect-ratio:3/1;object-fit:cover;margin-bottom:32px}.home-topics .section-header{align-items:center}.footer-note{font-size:11px!important;max-width:380px;color:#dce5d8}.page-head .lead{max-width:780px}.home-topics{padding-bottom:55px}
 @media(max-width:900px){.hero{gap:26px}.editorial-split{gap:30px}.semester-grid,.topic-grid,.project-grid{gap:18px}}@media(max-width:700px){.hero{grid-template-columns:1fr;gap:8px;padding-top:25px;padding-bottom:32px}.hero-image{aspect-ratio:16/10}.hero h1{font-size:clamp(42px,10vw,68px)}.hero-figure figcaption{font-size:9px}.editorial-split,.objectives-split{grid-template-columns:1fr;gap:25px}.semester-grid,.topic-grid{gap:26px}.semester-banner{aspect-ratio:16/9}.announcement{padding:23px}.home-topics .section-header{display:flex;align-items:start;flex-direction:column;gap:12px}.semester-copy{padding-top:15px}.semester-card h3{font-size:34px}.topic-card h3{font-size:29px}.footer-note{max-width:none}}
+
+/* Version 3: clean, high-contrast editorial identity. */
+:root{--ink:#17171c;--paper:#fff;--white:#fff;--line:#dce0ea;--muted:#4d5262;--dark:#2448f5;--lime:#d8f54b;--soft:#f2f4fa;--max:1320px}
+body{font-family:Arial,Helvetica,sans-serif}
+.header{background:#fff;border-bottom:1px solid var(--line)}
+.header-inner{min-height:90px}
+.brand-mark{width:51px;height:51px;flex:0 0 51px;background:transparent;color:var(--dark);display:block;letter-spacing:0}
+.brand-mark svg{width:100%;height:100%;display:block}
+.brand strong{font-size:18px;letter-spacing:-.55px;max-width:290px}
+.brand small{font-size:9px;letter-spacing:1.65px}
+.hero h1,h1,h2,.semester-card h3,.topic-card h3,.project-card h3,.footer-title{font-family:Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:-.055em}
+.hero h1{font-size:clamp(45px,5.7vw,82px);line-height:.99;color:var(--ink)}
+.hero-copy .eyebrow,.page-head .eyebrow{color:#2448f5}
+.hero-image{aspect-ratio:1.42}
+.hero-figure{position:relative}
+.hero-figure:before{content:"";position:absolute;inset:-10px -10px 39px 10px;background:var(--lime);z-index:-1}
+.hero-figure{isolation:isolate}
+.hero-figure figcaption{background:white;color:var(--muted)}
+.button{background:var(--dark);color:white;gap:30px}
+.button:hover{background:#1834b5}
+nav [aria-current="page"]{color:#2448f5;text-decoration-color:#2448f5}
+.dropdown-panel a:hover{background:#eff2ff;color:#1736c5}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #2448f5;outline-offset:4px}
+.section-header h2{font-size:clamp(31px,3.7vw,51px)}
+.section-header .text-link{color:#1736c5}
+.semester-card h3{font-size:clamp(27px,3vw,39px);letter-spacing:-.045em}
+.semester-card p{color:var(--muted)}
+.semester-card .small,.semester-card:first-child .small,.topic-card .small{color:#1736c5}
+.semester-copy,.topic-copy{padding-top:19px}
+.semester-card .arrow{color:#2448f5}
+.announcement{background:var(--lime);padding:30px 32px;border-left:0;gap:24px}
+.announcement p{color:#292f1a}
+.announcement h3{font-size:22px;letter-spacing:-.5px;line-height:1.2}
+.topic-card h3{font-size:clamp(23px,2.6vw,31px);letter-spacing:-.04em;line-height:1.13}
+.topic-card,.semester-card{border-bottom:1px solid var(--line)}
+.empty{background:var(--soft);border-left:5px solid #2448f5}
+footer{background:var(--ink);color:white}
+.footer-inner p,.footer-note{color:#d9dce8}
+.top-link{color:var(--lime)}
+@media(max-width:1000px){.brand strong{max-width:215px}.header-inner{gap:15px}nav{gap:20px}}
+@media(max-width:780px){.header-inner{flex-wrap:wrap;min-height:76px}.menu-toggle{display:block}.header-inner nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding-bottom:16px}.header-inner nav.open{display:flex}nav>a,.dropdown summary{border-top:1px solid var(--line);padding:13px 0}.dropdown-panel{position:static;box-shadow:none;background:transparent;border:0;padding:0 0 8px 12px}}
+@media(max-width:700px){.brand-mark{width:42px;height:42px;flex-basis:42px}.brand{gap:9px}.brand strong{font-size:15px;max-width:190px}.brand small{font-size:8px;letter-spacing:1.2px}.menu-toggle{padding:7px 9px;font-size:13px}.hero h1{font-size:clamp(42px,10vw,68px)}.hero-figure:before{inset:-6px -6px 35px 6px}.announcement{padding:22px}.topic-card h3{font-size:28px}}
+@media(max-width:360px){.brand strong{max-width:150px}.brand-mark{width:36px;height:36px;flex-basis:36px}.header-inner{gap:7px}}
