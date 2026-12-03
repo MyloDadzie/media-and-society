@@ -5,23 +5,28 @@ window.COURSE_CONTENT = {
   logoStyle: "monogram", // Options: connections, monogram, signal.
   institution: "Northwestern State University",
   tagline: "Media. Technology.\nSociety.",
-  intro: "Exploring how media and emerging technologies shape everyday life, human behavior and contemporary culture. A showcase of student ideas, research and creative work.",
+  intro: "How do media and emerging technologies shape the way we think, communicate, and experience the world? Through critical inquiry and creative experimentation, students explore the intersections of media, technology, and contemporary society.",
   homeImage: "hero.jpg", // Replace with your own class photograph.
   homeImageAlt: "Illustrative scene of young media creators collaborating around a film camera.",
   announcement: "Our student project repository is taking shape. As projects are completed and approved for public sharing, they will be featured here. Explore the course and return to discover the work of each cohort.",
   course: {
-    intro: "Media is more than the content we consume. It shapes how we see ourselves, understand others and participate in society.",
-    paragraphs: ["This course explores the relationship between media, culture, technology and social life. We examine how media institutions and everyday communication influence what becomes visible, whose voices are heard and how meaning is created.", "Through critical discussion, research and creative projects, students connect concepts from media studies to contemporary issues and their own experiences. The course repository brings these ideas to life through student-produced work."],
+    intro: "Media, Technology & Society examines the reciprocal relationship between media content, communication technologies, and contemporary society. The course approaches media and technology as both instruments of communication and cultural, political, and economic institutions that shape and are shaped by the societies in which they operate.",
+    paragraphs: [
+      "The learning experience extends beyond conventional classroom discussions and written assessments. Through experiential learning, collaborative inquiry, and creative experimentation, students engage with the theoretical and practical dimensions of media and communication. Central to this experience is the development of a research-informed, public-facing video essay that critically examines an issue relevant to the course. Students undertake a structured process of research, argument development, scriptwriting, visual storytelling, production, and post-production, translating complex academic ideas into accessible and compelling narratives for broader audiences.",
+      "Drawing on interdisciplinary perspectives from communication, media studies, sociology, and cultural studies, students investigate how economic, social, political, and cultural forces influence the development, circulation, and consumption of media and communication technologies. Equally important is an examination of how these technologies influence human behavior, social relationships, cultural identities, public discourse, and everyday experiences.",
+      "The course explores a range of contemporary issues, including media ownership and power, representation and identity, popular culture, digital platforms, artificial intelligence, technological change, and the globalization of media culture. Students are encouraged to interrogate taken-for-granted assumptions about media and technology, critically evaluate their own media practices, and consider the broader societal implications of an increasingly mediated world.",
+      "The course typically draws on David Croteau and William Hoynes's Media/Society, alongside selected scholarly readings, contemporary media texts, documentaries, and other multimedia resources. These materials provide a foundation for connecting theoretical perspectives with emerging developments in media, technology, and society.",
+      "The course seeks to cultivate critically informed media consumers, reflective technology users, and socially responsible content creators who can meaningfully engage with the opportunities, complexities, and challenges of contemporary media environments."
+    ],
     image: "course.jpg", imageAlt: "A vintage television, newspapers and a camera."
   },
   objectivesImage: "objectives.jpg",
   objectivesImageAlt: "Hands arranging storyboard sketches on a worktable.",
   objectives: [
-    "Explain key concepts and perspectives in media, technology and society.",
-    "Analyze relationships between media, culture, identity, power and technology.",
-    "Evaluate media messages and representations using evidence and critical reasoning.",
-    "Apply media studies concepts to contemporary issues and everyday experiences.",
-    "Communicate research and arguments through creative, accessible media projects."
+    "Explain key theories and concepts that illuminate the reciprocal relationship between media, communication technologies, and society.",
+    "Analyze how economic, political, social, and cultural forces shape media institutions, technological developments, and media content.",
+    "Critically evaluate the implications of media and emerging communication technologies for human behavior, cultural practices, social relationships, and public life.",
+    "Apply theoretical knowledge, research skills, and visual storytelling techniques to produce evidence-based, public-facing media content that addresses contemporary societal issues."
   ],
   professor: {
     name: "Course instructor",
