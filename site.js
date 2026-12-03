@@ -27,3 +27,257 @@ const logos={"connections": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\
 const mark=document.getElementById('brand-mark');if(mark)mark.innerHTML=logos[C.logoStyle]||logos.connections;
 document.getElementById('brand-title').textContent=C.siteTitle;document.getElementById('footer-title').textContent=C.siteTitle;document.getElementById('institution').textContent=C.institution;document.getElementById('semester-nav').innerHTML=C.semesters.map(s=>`<a href="${hash(s.id)}" data-page="${txt(s.id)}">${txt(s.title)}</a>`).join('');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});nav.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)nav.querySelectorAll('details').forEach(other=>{if(other!==d)other.open=false})}));document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menu.contains(e.target))closeNav();if(e.target.closest('a[href^="#"]')?.getAttribute('href')===location.hash)closeNav()});document.addEventListener('keydown',e=>{if(e.key==='Escape'){const d=nav.querySelector('details[open]');if(d){d.open=false;d.querySelector('summary').focus()}else if(nav.classList.contains('open')){closeNav();menu.focus()}}});window.addEventListener('hashchange',()=>render(true));render();
 })();
+
+/* VERSION 4: Electric Lime Editorial Identity */
+
+:root {
+    --ink: #17171C;
+    --paper: #F2F4FA;
+    --white: #FFFFFF;
+    --dark: #17171C;
+    --lime: #D8F54B;
+    --soft: #F2F4FA;
+    --muted: #17171C;
+    --line: rgba(23, 23, 28, 0.18);
+}
+
+/* Main website background */
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+}
+
+/* Dark navigation bar */
+
+.header {
+    background: var(--ink);
+    color: var(--white);
+    border-bottom: 3px solid var(--lime);
+}
+
+.brand strong {
+    color: var(--white);
+}
+
+.brand small {
+    color: var(--lime);
+}
+
+nav [aria-current="page"] {
+    color: var(--lime);
+    text-decoration-color: var(--lime);
+}
+
+nav a:hover,
+nav summary:hover {
+    color: var(--lime);
+}
+
+.dropdown-panel {
+    background: var(--ink);
+    color: var(--white);
+    border-color: var(--lime);
+}
+
+.dropdown-panel a:hover {
+    background: var(--lime);
+    color: var(--ink);
+}
+
+.menu-toggle {
+    color: var(--white);
+    border-color: var(--lime);
+}
+
+/* Hero section */
+
+.hero {
+    background: var(--paper);
+}
+
+.hero-copy .eyebrow,
+.page-head .eyebrow {
+    color: var(--ink);
+}
+
+.hero-figure figcaption {
+    background: var(--paper);
+    color: var(--ink);
+}
+
+/* Electric lime buttons */
+
+.button {
+    background: var(--lime);
+    color: var(--ink);
+}
+
+.button:hover {
+    background: var(--ink);
+    color: var(--white);
+}
+
+/* Accessible keyboard focus */
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 6px var(--lime);
+}
+
+/* Student repository cards */
+
+.semester-card,
+.semester-card:first-child,
+.semester-card:hover {
+    background: var(--white);
+}
+
+.semester-copy {
+    padding: 22px;
+}
+
+.semester-card .small,
+.semester-card:first-child .small,
+.topic-card .small {
+    background: var(--lime);
+    color: var(--ink);
+    padding: 5px 9px;
+    display: inline-block;
+}
+
+.semester-card .arrow {
+    color: var(--ink);
+}
+
+/* Repository announcement */
+
+.announcement {
+    background: var(--lime);
+    color: var(--ink);
+}
+
+.announcement p {
+    color: var(--ink);
+}
+
+/* Dark Ideas We Explore section */
+
+.home-topics {
+    background: var(--ink);
+    color: var(--white);
+    max-width: none;
+    padding-inline: max(48px, calc((100% - 1224px) / 2));
+}
+
+.home-topics .topic-card h3 {
+    color: var(--white);
+}
+
+.home-topics .topic-card p {
+    color: var(--paper);
+}
+
+.home-topics .topic-card {
+    border-bottom-color: rgba(255, 255, 255, 0.25);
+}
+
+.section-header .text-link {
+    color: var(--ink);
+}
+
+.home-topics .section-header .text-link {
+    color: var(--lime);
+}
+
+/* Interior page headings */
+
+.page-head {
+    background: var(--lime);
+    color: var(--ink);
+    max-width: none;
+    padding-inline: max(48px, calc((100% - 1224px) / 2));
+}
+
+.page-head .lead {
+    color: var(--ink);
+}
+
+.body-section {
+    background: var(--paper);
+}
+
+/* Empty student galleries */
+
+.empty {
+    background: var(--ink);
+    color: var(--white);
+    border-left: 5px solid var(--lime);
+}
+
+.empty p {
+    color: var(--paper);
+}
+
+.empty .eyebrow {
+    color: var(--lime);
+}
+
+/* Remove blue from alternative logos */
+
+.brand-mark svg rect[fill="#2448F5"] {
+    fill: var(--ink);
+}
+
+.brand-mark svg circle[fill="#2448F5"] {
+    fill: var(--ink);
+}
+
+/* Footer */
+
+footer {
+    background: var(--ink);
+    color: var(--white);
+    border-top: 3px solid var(--lime);
+}
+
+.footer-title,
+.top-link {
+    color: var(--lime);
+}
+
+.footer-inner p,
+.footer-note {
+    color: var(--paper);
+}
+
+/* Responsive layouts */
+
+@media (max-width: 900px) {
+    .home-topics,
+    .page-head {
+        padding-inline: 28px;
+    }
+}
+
+@media (max-width: 780px) {
+    nav > a,
+    .dropdown summary {
+        border-top-color: rgba(255, 255, 255, 0.2);
+    }
+}
+
+@media (max-width: 700px) {
+    .home-topics,
+    .page-head {
+        padding-inline: 20px;
+    }
+
+    .semester-copy {
+        padding: 18px;
+    }
+}
+
