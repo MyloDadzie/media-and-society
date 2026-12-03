@@ -46,3 +46,257 @@ footer{background:var(--ink);color:white}
 @media(max-width:780px){.header-inner{flex-wrap:wrap;min-height:76px}.menu-toggle{display:block}.header-inner nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding-bottom:16px}.header-inner nav.open{display:flex}nav>a,.dropdown summary{border-top:1px solid var(--line);padding:13px 0}.dropdown-panel{position:static;box-shadow:none;background:transparent;border:0;padding:0 0 8px 12px}}
 @media(max-width:700px){.brand-mark{width:42px;height:42px;flex-basis:42px}.brand{gap:9px}.brand strong{font-size:15px;max-width:190px}.brand small{font-size:8px;letter-spacing:1.2px}.menu-toggle{padding:7px 9px;font-size:13px}.hero h1{font-size:clamp(42px,10vw,68px)}.hero-figure:before{inset:-6px -6px 35px 6px}.announcement{padding:22px}.topic-card h3{font-size:28px}}
 @media(max-width:360px){.brand strong{max-width:150px}.brand-mark{width:36px;height:36px;flex-basis:36px}.header-inner{gap:7px}}
+/* VERSION 4: Electric Lime Editorial Identity */
+
+:root {
+    --ink: #17171C;
+    --paper: #F2F4FA;
+    --white: #FFFFFF;
+    --dark: #17171C;
+    --lime: #D8F54B;
+    --soft: #F2F4FA;
+    --muted: #17171C;
+    --line: rgba(23, 23, 28, 0.18);
+}
+
+/* Main website background */
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+}
+
+/* Dark navigation bar */
+
+.header {
+    background: var(--ink);
+    color: var(--white);
+    border-bottom: 3px solid var(--lime);
+}
+
+.brand strong {
+    color: var(--white);
+}
+
+.brand small {
+    color: var(--lime);
+}
+
+nav [aria-current="page"] {
+    color: var(--lime);
+    text-decoration-color: var(--lime);
+}
+
+nav a:hover,
+nav summary:hover {
+    color: var(--lime);
+}
+
+.dropdown-panel {
+    background: var(--ink);
+    color: var(--white);
+    border-color: var(--lime);
+}
+
+.dropdown-panel a:hover {
+    background: var(--lime);
+    color: var(--ink);
+}
+
+.menu-toggle {
+    color: var(--white);
+    border-color: var(--lime);
+}
+
+/* Hero section */
+
+.hero {
+    background: var(--paper);
+}
+
+.hero-copy .eyebrow,
+.page-head .eyebrow {
+    color: var(--ink);
+}
+
+.hero-figure figcaption {
+    background: var(--paper);
+    color: var(--ink);
+}
+
+/* Electric lime buttons */
+
+.button {
+    background: var(--lime);
+    color: var(--ink);
+}
+
+.button:hover {
+    background: var(--ink);
+    color: var(--white);
+}
+
+/* Accessible keyboard focus */
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 6px var(--lime);
+}
+
+/* Student repository cards */
+
+.semester-card,
+.semester-card:first-child,
+.semester-card:hover {
+    background: var(--white);
+}
+
+.semester-copy {
+    padding: 22px;
+}
+
+.semester-card .small,
+.semester-card:first-child .small,
+.topic-card .small {
+    background: var(--lime);
+    color: var(--ink);
+    padding: 5px 9px;
+    display: inline-block;
+}
+
+.semester-card .arrow {
+    color: var(--ink);
+}
+
+/* Repository announcement */
+
+.announcement {
+    background: var(--lime);
+    color: var(--ink);
+}
+
+.announcement p {
+    color: var(--ink);
+}
+
+/* Dark Ideas We Explore section */
+
+.home-topics {
+    background: var(--ink);
+    color: var(--white);
+    max-width: none;
+    padding-inline: max(48px, calc((100% - 1224px) / 2));
+}
+
+.home-topics .topic-card h3 {
+    color: var(--white);
+}
+
+.home-topics .topic-card p {
+    color: var(--paper);
+}
+
+.home-topics .topic-card {
+    border-bottom-color: rgba(255, 255, 255, 0.25);
+}
+
+.section-header .text-link {
+    color: var(--ink);
+}
+
+.home-topics .section-header .text-link {
+    color: var(--lime);
+}
+
+/* Interior page headings */
+
+.page-head {
+    background: var(--lime);
+    color: var(--ink);
+    max-width: none;
+    padding-inline: max(48px, calc((100% - 1224px) / 2));
+}
+
+.page-head .lead {
+    color: var(--ink);
+}
+
+.body-section {
+    background: var(--paper);
+}
+
+/* Empty student galleries */
+
+.empty {
+    background: var(--ink);
+    color: var(--white);
+    border-left: 5px solid var(--lime);
+}
+
+.empty p {
+    color: var(--paper);
+}
+
+.empty .eyebrow {
+    color: var(--lime);
+}
+
+/* Remove blue from alternative logos */
+
+.brand-mark svg rect[fill="#2448F5"] {
+    fill: var(--ink);
+}
+
+.brand-mark svg circle[fill="#2448F5"] {
+    fill: var(--ink);
+}
+
+/* Footer */
+
+footer {
+    background: var(--ink);
+    color: var(--white);
+    border-top: 3px solid var(--lime);
+}
+
+.footer-title,
+.top-link {
+    color: var(--lime);
+}
+
+.footer-inner p,
+.footer-note {
+    color: var(--paper);
+}
+
+/* Responsive layouts */
+
+@media (max-width: 900px) {
+    .home-topics,
+    .page-head {
+        padding-inline: 28px;
+    }
+}
+
+@media (max-width: 780px) {
+    nav > a,
+    .dropdown summary {
+        border-top-color: rgba(255, 255, 255, 0.2);
+    }
+}
+
+@media (max-width: 700px) {
+    .home-topics,
+    .page-head {
+        padding-inline: 20px;
+    }
+
+    .semester-copy {
+        padding: 18px;
+    }
+}
+
+
