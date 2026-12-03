@@ -2,7 +2,7 @@
    See README.md for examples. Keep quotation marks and commas in place. */
 window.COURSE_CONTENT = {
   siteTitle: "Media, Technology & Society",
-  logoStyle: "connections", // Options: connections, monogram, signal.
+  logoStyle: "monogram", // Options: connections, monogram, signal.
   institution: "Northwestern State University",
   tagline: "Media. Technology.\nSociety.",
   intro: "Exploring how media and emerging technologies shape everyday life, human behavior and contemporary culture. A showcase of student ideas, research and creative work.",
